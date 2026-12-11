@@ -1,7 +1,51 @@
+# macOS
 __MACOSX/
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python virtual environments
 .venv/
 venv/
 env/
-.ipynb_checkpoints/
+
+# Python build and cache files
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# TensorFlow/Jupyter runtime logs
+logs/
+tensorboard/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+
+# General logs and temporary files
+*.log
+*.tmp
+*.bak
